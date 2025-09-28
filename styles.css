@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.card {
+    width: 80%;
+    background-color: rgb(31, 30, 30);
+    border-radius: 12px;
+    color: white;
+}
+
+.navbar {
+    width: 100%;
+    background-color: rgb(13, 60, 114);
+    padding: 1rem 2rem;
+    border-radius: 12px 12px 0 0;
+    border-bottom: 2px solid rgb(41, 13, 38);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 { 
+    font-size: 1.8rem;
+}
+
+.botoes {
+    display: flex;
+    gap: 1rem;
+}
+
+.botoes button {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.conteudo {
+    padding: 2rem;
+}
+
+.conteudo h3 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: white;
+}
+
+.conteudo h4 {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #bdbdbd;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.sites h2, .sobre h2 {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #555;
+    margin-top: 1rem;
+}
+
+.sites {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.imagens-container {
+    display: flex;         
+    flex-wrap: wrap;       
+    justify-content: center; 
+    gap: 1.5rem;           
+}
+
+.imagens {
+    width: 30%;            
+    background-color: black;
+    border-radius: 8px;
+    border: 1px solid #444; 
+    display: flex;
+    flex-direction: column;
+}
+
+.imagens img { 
+    width: 100%;           
+    height: 9rem;
+    object-fit: cover; 
+}
+.imagens p { 
+    padding: 1rem; 
+    font-size: 1rem; 
+    flex-grow: 1; 
+    text-align: center;
+}
+
+.sobre {
+    margin-top: 3rem;
+}
+
+.bibliografia {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.foto img {
+    width: 11rem;
+    height: 11rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.texto p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #c4c4c4;
+}
+
+.newsletter h3{
+    text-align: center;
+    justify-content: center;
+}
+
+.formulario {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #1c1c1c;
+    border: 1px solid #444;
+    border-radius: 8px;
+    width: 50%;
+    margin-top: 1rem;
+    gap: 1rem;
+    padding: 2rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.formulario h2{
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.formulario input {
+    width: 100%;               
+    padding: 0.8rem;        
+    font-size: 1rem;         
+    border-radius: 5px;      
+    border: 1px solid #555;  
+    background-color: #a7a5a5;  
+    color: rgb(0, 0, 0);
+}
+
+.formulario button {
+    width: 100%;
+    align-self: center; 
+    background-color: rgb(13, 60, 114); 
+    color: white;
+    border: none;
+    border-radius: 5rem;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.rodape {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #bdbdbd;
+    background-color: rgb(13, 60, 114);
+}
